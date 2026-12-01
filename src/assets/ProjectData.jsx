@@ -1,8 +1,21 @@
 import blogImage from "./blog.png";
 import weatherImage from "./weather.png";
 import arch from "./arch.png";
+import tokenizerImage from "./tokenizer.svg";
 
 export const projectsData = [
+  {
+    id: 4,
+    title: "Token Studio",
+    description:
+      "An interactive tokenizer visualizer for exploring token pieces, token IDs, and decoded text.",
+    longDescription:
+      "Built a one-page tokenizer visualizer that lets you choose a model, enter text, and inspect how it is tokenized. Token Studio displays the resulting token pieces and IDs alongside the decoded output, powered by js-tiktoken.",
+    imageUrl: tokenizerImage,
+    technologies: ["React", "TypeScript", "Vite", "js-tiktoken"],
+    liveLink: "https://tokenizer.anshul333y.me/",
+    repoLink: "https://github.com/anshul333y/tokenizer",
+  },
   {
     id: 1,
     title: "Full-Stack Blogging Platform",

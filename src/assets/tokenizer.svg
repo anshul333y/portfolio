@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+  <rect width="1200" height="600" fill="#0F172A"/>
+  <circle cx="1020" cy="112" r="220" fill="#4338CA" fill-opacity=".2"/>
+  <circle cx="175" cy="526" r="260" fill="#0891B2" fill-opacity=".14"/>
+  <rect x="116" y="82" width="968" height="436" rx="24" fill="#111C33" stroke="#334155" stroke-width="2"/>
+  <circle cx="154" cy="118" r="7" fill="#F87171"/>
+  <circle cx="180" cy="118" r="7" fill="#FBBF24"/>
+  <circle cx="206" cy="118" r="7" fill="#34D399"/>
+  <text x="600" y="126" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" text-anchor="middle">TOKEN STUDIO</text>
+  <text x="160" y="190" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="700">Explore your text, one token at a time.</text>
+  <rect x="160" y="220" width="880" height="106" rx="12" fill="#0B1222" stroke="#334155"/>
+  <text x="184" y="263" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="19">The quick brown fox jumps over the lazy dog.</text>
+  <rect x="160" y="356" width="145" height="54" rx="10" fill="#312E81"/>
+  <text x="232" y="390" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" text-anchor="middle">The</text>
+  <rect x="319" y="356" width="145" height="54" rx="10" fill="#164E63"/>
+  <text x="391" y="390" fill="#A5F3FC" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" text-anchor="middle"> quick</text>
+  <rect x="478" y="356" width="145" height="54" rx="10" fill="#3F3F46"/>
+  <text x="550" y="390" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" text-anchor="middle"> brown</text>
+  <rect x="637" y="356" width="145" height="54" rx="10" fill="#713F12"/>
+  <text x="709" y="390" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" text-anchor="middle"> fox</text>
+  <rect x="796" y="356" width="145" height="54" rx="10" fill="#4C1D95"/>
+  <text x="868" y="390" fill="#DDD6FE" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" text-anchor="middle"> jumps</text>
+  <text x="160" y="462" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">TOKEN PIECES</text>
+  <text x="1040" y="462" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" text-anchor="end">9 tokens</text>
+</svg>
