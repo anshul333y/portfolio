@@ -1,9 +1,22 @@
 import blogImage from "./blog.png";
 import weatherImage from "./weather.png";
 import arch from "./arch.png";
+import aiQaBotImage from "./ai-qa-bot.svg";
 import tokenizerImage from "./tokenizer.svg";
 
 export const projectsData = [
+  {
+    id: 5,
+    title: "AI Q&A Bot",
+    description:
+      "A Gemini-powered question-and-answer bot with a live web app.",
+    longDescription:
+      "A Python-based Q&A bot powered by Google's Gemini API, with a Docker-based setup. Try it at ai.anshul333y.me or explore the source on GitHub.",
+    imageUrl: aiQaBotImage,
+    technologies: ["Python", "Google Gemini", "Docker"],
+    liveLink: "https://ai.anshul333y.me",
+    repoLink: "https://github.com/anshul333y/qna-bot",
+  },
   {
     id: 4,
     title: "Token Studio",

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="40" x2="1080" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#background)"/>
+  <circle cx="1030" cy="90" r="220" fill="#7C3AED" fill-opacity=".12"/>
+  <circle cx="170" cy="540" r="240" fill="#06B6D4" fill-opacity=".1"/>
+  <rect x="116" y="68" width="968" height="464" rx="24" fill="#0B1220" stroke="#334155" stroke-width="2"/>
+  <path d="M140 68h920a24 24 0 0 1 24 24v54H116V92a24 24 0 0 1 24-24Z" fill="#111C33"/>
+  <circle cx="154" cy="107" r="7" fill="#F87171"/>
+  <circle cx="180" cy="107" r="7" fill="#FBBF24"/>
+  <circle cx="206" cy="107" r="7" fill="#34D399"/>
+  <path d="M258 98h20l5 8-5 8h-20l-5-8 5-8Z" fill="url(#accent)"/>
+  <text x="292" y="113" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600">AI Q&amp;A BOT</text>
+  <text x="1040" y="113" fill="#64748B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" text-anchor="end">Powered by Gemini</text>
+  <text x="600" y="194" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="700" text-anchor="middle">Ask a question. Get a clear answer.</text>
+  <text x="600" y="224" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" text-anchor="middle">Your AI assistant for curious minds.</text>
+  <rect x="268" y="253" width="664" height="68" rx="16" fill="#172033" stroke="#334155"/>
+  <text x="296" y="295" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17">How do large language models understand a question?</text>
+  <circle cx="894" cy="287" r="22" fill="#4F46E5"/>
+  <path d="m894 275 3.2 8.8L906 287l-8.8 3.2L894 299l-3.2-8.8L882 287l8.8-3.2L894 275Z" fill="#E0E7FF"/>
+  <rect x="268" y="343" width="664" height="128" rx="16" fill="#111C33"/>
+  <circle cx="298" cy="377" r="12" fill="url(#accent)"/>
+  <path d="m298 370 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#0F172A"/>
+  <text x="322" y="382" fill="#C4B5FD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">AI ASSISTANT</text>
+  <text x="296" y="417" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">They process your words as patterns, then use context to predict</text>
+  <text x="296" y="444" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">a useful response—turning complex ideas into a natural conversation.</text>
+  <rect x="833" y="483" width="99" height="4" rx="2" fill="url(#accent)" fill-opacity=".8"/>
+</svg>
