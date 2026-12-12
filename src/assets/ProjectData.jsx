@@ -1,34 +1,10 @@
-import blogImage from "./blog.png";
+import blogImage from "./bloghub.png";
 import weatherImage from "./weather.png";
 import arch from "./arch.png";
 import aiQaBotImage from "./ai-qa-bot.svg";
 import tokenizerImage from "./tokenizer.svg";
 
 export const projectsData = [
-  {
-    id: 5,
-    title: "AI Q&A Bot",
-    description:
-      "A Gemini-powered question-and-answer bot with a live web app.",
-    longDescription:
-      "A Python-based Q&A bot powered by Google's Gemini API, with a Docker-based setup. Try it at ai.anshul333y.me or explore the source on GitHub.",
-    imageUrl: aiQaBotImage,
-    technologies: ["Python", "Google Gemini", "Docker"],
-    liveLink: "https://ai.anshul333y.me",
-    repoLink: "https://github.com/anshul333y/qna-bot",
-  },
-  {
-    id: 4,
-    title: "Token Studio",
-    description:
-      "An interactive tokenizer visualizer for exploring token pieces, token IDs, and decoded text.",
-    longDescription:
-      "Built a one-page tokenizer visualizer that lets you choose a model, enter text, and inspect how it is tokenized. Token Studio displays the resulting token pieces and IDs alongside the decoded output, powered by js-tiktoken.",
-    imageUrl: tokenizerImage,
-    technologies: ["React", "TypeScript", "Vite", "js-tiktoken"],
-    liveLink: "https://tokenizer.anshul333y.me/",
-    repoLink: "https://github.com/anshul333y/tokenizer",
-  },
   {
     id: 1,
     title: "Full-Stack Blogging Platform",
@@ -49,8 +25,8 @@ export const projectsData = [
       "Zod",
       "JWT",
     ],
-    liveLink: "https://blog.anshul333y.me",
-    repoLink: "https://github.com/anshul333y/blog-app",
+    liveLink: "https://bloghub.anshul333y.me",
+    repoLink: "https://github.com/anshul333y/bloghub",
   },
   {
     id: 2,
@@ -92,5 +68,29 @@ export const projectsData = [
     ],
     liveLink: "https://github.com/anshul333y/scripts",
     repoLink: "https://github.com/anshul333y/.dots",
+  },
+  {
+    id: 4,
+    title: "AI Q&A Bot",
+    description:
+      "A Gemini-powered question-and-answer bot with a live web app.",
+    longDescription:
+      "A Python-based Q&A bot powered by Google's Gemini API, with a Docker-based setup. Try it at ai.anshul333y.me or explore the source on GitHub.",
+    imageUrl: aiQaBotImage,
+    technologies: ["Python", "Google Gemini", "Docker"],
+    liveLink: "https://ai.anshul333y.me",
+    repoLink: "https://github.com/anshul333y/qna-bot",
+  },
+  {
+    id: 5,
+    title: "Token Studio",
+    description:
+      "An interactive tokenizer visualizer for exploring token pieces, token IDs, and decoded text.",
+    longDescription:
+      "Built a one-page tokenizer visualizer that lets you choose a model, enter text, and inspect how it is tokenized. Token Studio displays the resulting token pieces and IDs alongside the decoded output, powered by js-tiktoken.",
+    imageUrl: tokenizerImage,
+    technologies: ["React", "TypeScript", "Vite", "js-tiktoken"],
+    liveLink: "https://tokenizer.anshul333y.me/",
+    repoLink: "https://github.com/anshul333y/tokenizer",
   },
 ];
